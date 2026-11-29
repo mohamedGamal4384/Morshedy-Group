@@ -225,9 +225,9 @@ Detailed views provide insights into the performance of individual compounds.
 
 ## 👤 Author
 
-**[Your Name]**
+**Mohamed Gamal**
 
 Data Analyst | Power BI | SQL | Excel | DAX | Data Visualization
 
 - **GitHub:** [mohamedGamal4384](https://github.com/mohamedGamal4384)
-- **LinkedIn:** [Add LinkedIn Profile](https://www.linkedin.com/)
+- **LinkedIn:** [Mohamed Gamal](https://www.linkedin.com/in/mohamed-gamal-95ba65215/)

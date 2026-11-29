@@ -176,7 +176,7 @@ Detailed views provide insights into the performance of individual compounds.
 
 **Rihana Rayhanna Avenue**
 
-![Rihana Rayhanna Avenue](Dashboard%20Previews/Rihana%20Rayhanna%20Avenue.png)
+![Rihana Rayhanna Avenue](https://github.com/mohamedGamal4384/Morshedy-Group/raw/main/Dashboard%20Previews/Rihana%20Rayhanna%20Avenue.png)
 
 **Skyline Katamya Compound**
 

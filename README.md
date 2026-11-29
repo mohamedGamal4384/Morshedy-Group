@@ -97,33 +97,10 @@ Additional disconnected tables support date comparisons and custom DAX calculati
 
 ### Model Structure
 
-```mermaid
-flowchart TD
-    P[Project Dim]
-    C[Customer Dim]
-    B[Bank Dim]
-    U[Units Dim]
-    D[Date Dim]
-    I[Installment Dim]
+The project follows a Galaxy Schema with two fact tables sharing common dimensions.
 
-    FS[Fact_Sales]
-    FP[Fact_Payments]
+![Data Model](Dashboard%20Previews/Model%20Structure.png)
 
-    P --> FS
-    P --> FP
-    C --> FS
-    C --> FP
-    B --> FS
-    B --> FP
-    U --> FS
-    U --> FP
-    D --> FP
-    I --> FP
-```
-
-The two fact tables were kept separate because they have different levels of granularity. This prevents unit-level sales values from being duplicated across installment records.
-
----
 
 ## 🛠️ Tools & Technologies Used
 

@@ -538,8 +538,8 @@ Morshedy-Group/
 
 Data Analyst | Power BI | SQL | Excel | DAX | Data Visualization
 
-- **GitHub:** [Your GitHub Profile](https://github.com/)
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
+- **GitHub:** [Your GitHub Profile]([https://github.com/](https://github.com/mohamedGamal4384))
+- **LinkedIn:** [Your LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/mohamed-gamal-95ba65215/))
 
 ---
 
